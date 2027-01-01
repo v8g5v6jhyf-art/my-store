@@ -1,0 +1,8 @@
+{"apps":[
+ {"package":"jp.sakai.misesutv","name":"ミセス今日のテレビ","description":"ミセスの番組情報を大きく表示します","color":"#2E7D6B",
+  "updateUrl":"https://v8g5v6jhyf-art.github.io/misesu-tv-today/update.json"},
+ {"package":"jp.sakai.bingotv","name":"ビンゴルーレット","description":"ビンゴの数字を引くルーレットです","color":"#C2410C",
+  "updateUrl":"https://v8g5v6jhyf-art.github.io/bingo-tv/update.json"},
+ {"package":"jp.sakai.mystore","name":"マイストア","description":"このストアです","color":"#3949AB",
+  "updateUrl":"https://v8g5v6jhyf-art.github.io/my-store/update.json"}
+]}
