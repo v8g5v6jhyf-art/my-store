@@ -5,6 +5,6 @@
   "updateUrl":"https://v8g5v6jhyf-art.github.io/bingo-tv/update.json"},
  {"package":"jp.sakai.mystore","name":"マイストア","description":"このストアです","color":"#3949AB",
   "updateUrl":"https://v8g5v6jhyf-art.github.io/my-store/update.json"},
- {"package":"jp.sakai.nyushiquiz","name":"高校入試クイズ","description":"理科と社会の一問一答です","color":"#24427A",
+ {"package":"jp.sakai.nyushiquiz","name":"高校入試クイズ","description":"理科・社会・英語の4択クイズです","color":"#24427A",
   "updateUrl":"https://v8g5v6jhyf-art.github.io/nyushi-quiz/update.json"}
 ]}
